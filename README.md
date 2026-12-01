@@ -8,8 +8,7 @@ I enjoy turning real-world problems into reliable software — from designing RE
 
 ### 📚 Background
 
-🎓 **B.Sc. Software Engineering**
-student @ Addis Ababa Science and Technology University
+🎓 **B.Sc. Software Engineering** Addis Ababa Science and Technology University
 
 ☁️ **AWS Certified Solutions Architect – Associate**
 ☁️ **AWS Certified Cloud Practitioner**
