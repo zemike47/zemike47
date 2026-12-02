@@ -1,5 +1,5 @@
 <h4 align="center">
-  <samp>ሰላም 👋🏾 ወደ GitHub ፕሮፋይሌ እንኳን በደህና መጡ! እኔ ሚኪያስ አለማየሁ እባላለሁ። ሶፍትዌር መሐንዲስ፣ A2SV G7 ተመራቂ እና AWS Certified Solutions Architect ነኝ። አዳዲስ ቴክኖሎጂዎችን መማርና መገንባት እወዳለሁ። 💻 ☁️</samp>
+  <samp>ሰላም 👋🏾 ወደ GitHub ፕሮፋይሌ እንኳን በደህና መጡ! እኔ ሚኪያስ አለማየሁ እባላለሁ። ሶፍትዌር መሐንዲስ፣ AWS Certified Solutions Architect ነኝ። አዳዲስ ቴክኖሎጂዎችን መማርና መገንባት እወዳለሁ። 💻 ☁️</samp>
 </h4>
 
 <p align="center">
