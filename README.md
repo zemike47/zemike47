@@ -3,7 +3,7 @@
 </h4>
 
 <p align="center">
-  <img width="250" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation">
+  <img width="250" src="https://media.tenor.com/2uyENRmiUt0AAAAC/coding.gif" alt="Coding animation">
 </p>
 
 <p align="center">
