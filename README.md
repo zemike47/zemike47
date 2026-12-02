@@ -1,9 +1,9 @@
 <h4 align="center">
-  <samp>Hi there 👋🏾 Welcome to my GitHub! I'm Mikiyas Alemayehu, a Software Engineer, A2SV G7 Alumni, AWS Certified Solutions Architect, and Cloud Enthusiast 💻 ☁️</samp>
+  <samp>ሰላም 👋🏾 ወደ GitHub ፕሮፋይሌ እንኳን በደህና መጡ! እኔ ሚኪያስ አለማየሁ እባላለሁ። ሶፍትዌር መሐንዲስ፣ A2SV G7 ተመራቂ እና AWS Certified Solutions Architect ነኝ። አዳዲስ ቴክኖሎጂዎችን መማርና መገንባት እወዳለሁ። 💻 ☁️</samp>
 </h4>
 
 <p align="center">
-  <img width="250" src="https://media.tenor.com/2uyENRmiUt0AAAAC/coding.gif" alt="Coding animation">
+  <img width="250" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation">
 </p>
 
 <p align="center">
@@ -23,5 +23,5 @@
 </p>
 
 <p align="center">
-  <samp>Check out my repositories ⬇️</samp>
+  <samp>የ GitHub ፕሮጀክቶቼን ከታች ይመልከቱ ⬇️</samp>
 </p>
