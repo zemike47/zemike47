@@ -1,26 +1,27 @@
-## MIKIYAS ALEMAYEHU GEBREWOLD
+<h4 align="center">
+  <samp>Hi there 👋🏾 Welcome to my GitHub! I'm Mikiyas Alemayehu, a Software Engineer, A2SV G7 Alumni, AWS Certified Solutions Architect, and Cloud Enthusiast 💻 ☁️</samp>
+</h4>
 
-**Software Engineer | Backend & Cloud**
+<p align="center">
+  <img width="250" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation">
+</p>
 
-I’m a Software Engineering graduate focused on building **backend systems, cloud infrastructure, and scalable web applications**.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,react,nodejs,express,postgres,prisma,aws,docker,linux&theme=dark" />
+</p>
 
-I enjoy turning real-world problems into reliable software — from designing REST APIs and database workflows to deploying containerized applications on AWS.
+<p align="center">
+  <a href="https://github.com/zemike47">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/mikiyalemayehu/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black"/>
+  </a>
+</p>
 
-### 📚 Background
-
-🎓 **B.Sc. Software Engineering** Addis Ababa Science and Technology University
-
-☁️ **AWS Certified Solutions Architect – Associate**
-☁️ **AWS Certified Cloud Practitioner**
-
-I also contribute as a **Volunteer Mentor & Country Leads Team Monitor** in the ALX AWS community, working with learners, mentors, administrators, and teams across different African countries.
-
-### 🤝 Let's Connect
-
-* 💼 [LinkedIn](https://www.linkedin.com/in/mikiyasalemayehu/)
-* 🐙 [GitHub](https://github.com/zemike47)
-* 📧 **[mikiyasalemayehu35@gmail.com](mailto:mikiyasalemayehu35@gmail.com)**
-
----
-
-⭐ Feel free to explore my repositories and follow my journey as I build, deploy, and improve real-world software systems.
+<p align="center">
+  <samp>Check out my repositories ⬇️</samp>
+</p>
